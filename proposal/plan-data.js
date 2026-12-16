@@ -36,9 +36,9 @@ const PLAN = {
  "en": {
   "h1": "Marketing plan for Cradelle Studio",
   "intro": "What I heard: 1. You want more of your work to come to you through interior designers and ultimately transition to them being your clients. 2. You want to scale and standardize kitchen production 3. You want to start adding soft furniture too, via a partner in Porto.",
-  "hint": "Select a stage to open its details. Timings are proposed and can move.",
+  "hint": "Click any stage to open its details below. Timings are proposed and can move.",
   "dims": [
-   "≈ 1 month",
+   "≈ 30 days",
    "after the new site is live"
   ],
   "cols": [
@@ -70,7 +70,7 @@ const PLAN = {
      "The list of current projects with expected finish dates.",
      "An introduction to the photographer and the video team."
     ],
-    "when": "The first part of month one, before the portfolio work begins."
+    "when": "Week 1, before the portfolio work begins."
    },
    {
     "k": "B",
@@ -97,7 +97,7 @@ const PLAN = {
    {
     "k": "C",
     "t": "Build the portfolio, then the website",
-    "w": "Month one, from what A and B found",
+    "w": "Days 1-30, from what A and B found",
     "goal": "Designers need to see what you have made and what you can make, from a single closet to a whole house, so the portfolio comes first and the site is rebuilt around it.",
     "map": true,
     "work": [
@@ -115,7 +115,7 @@ const PLAN = {
      "Project facts: scope, materials and designer credit.",
      "A decision on the name of the page for designers."
     ],
-    "when": "The end of month one, using what the audit and the designer conversations produced."
+    "when": "By day 30, using what the audit and the designer conversations produced."
    },
    {
     "k": "D",
@@ -262,15 +262,16 @@ const PLAN = {
    "conflict": "A newer version was saved meanwhile, so the page is reloading to it. These changes weren't saved.",
    "readonly": "This view can't save changes.",
    "rate": "Saving too often. Wait a moment, then save again.",
-   "fail": "Couldn't save just now. Your changes are still here, so try again in a moment."
+   "fail": "Couldn't save just now. Your changes are still here, so try again in a moment.",
+   "days": "Days"
   }
  },
  "ru": {
   "h1": "Маркетинговый план для Cradelle Studio",
   "intro": "Что я услышала: 1. Вы хотите, чтобы больше заказов приходило к вам через дизайнеров интерьера, а в итоге чтобы вашими клиентами стали сами дизайнеры. 2. Вы хотите масштабировать и стандартизировать производство кухонь. 3. Вы хотите добавить в предложение мягкую мебель вместе с партнёром из Порту.",
-  "hint": "Кликните на этап, чтобы открыть. Сроки предварительные и могут сдвигаться.",
+  "hint": "Нажмите на любой этап, чтобы открыть подробности ниже. Сроки предварительные и могут сдвигаться.",
   "dims": [
-   "≈ 1 месяц",
+   "≈ 30 дней",
    "после запуска нового сайта"
   ],
   "cols": [
@@ -302,7 +303,7 @@ const PLAN = {
      "Список текущих проектов с ожидаемыми датами завершения.",
      "Знакомство с фотографом и видеокомандой."
     ],
-    "when": "Начало первого месяца, до работы над портфолио."
+    "when": "Первая неделя, до работы над портфолио."
    },
    {
     "k": "B",
@@ -329,7 +330,7 @@ const PLAN = {
    {
     "k": "C",
     "t": "Сначала портфолио, затем сайт",
-    "w": "Первый месяц, по итогам этапов A и B",
+    "w": "Дни 1–30, по итогам этапов A и B",
     "map": true,
     "goal": "Дизайнерам нужно видеть, что вы уже сделали и что можете сделать, от одного шкафа до целого дома, поэтому сначала создаётся портфолио, а сайт перестраивается вокруг него.",
     "work": [
@@ -347,7 +348,7 @@ const PLAN = {
      "Сведения о проектах: объём работ, материалы и имя дизайнера.",
      "Решение о названии страницы для дизайнеров."
     ],
-    "when": "Конец первого месяца, на основе аудита и разговоров с дизайнерами."
+    "when": "К 30-му дню, на основе аудита и разговоров с дизайнерами."
    },
    {
     "k": "D",
@@ -493,7 +494,8 @@ const PLAN = {
    "conflict": "Тем временем была сохранена более новая версия, и страница перезагружается к ней. Эти изменения не сохранились.",
    "readonly": "В этом режиме сохранять изменения нельзя.",
    "rate": "Слишком частые сохранения. Подождите немного и сохраните снова.",
-   "fail": "Сейчас не получилось сохранить. Изменения на месте, попробуйте ещё раз через минуту."
+   "fail": "Сейчас не получилось сохранить. Изменения на месте, попробуйте ещё раз через минуту.",
+   "days": "Дни"
   }
  }
 };

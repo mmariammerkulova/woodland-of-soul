@@ -98,7 +98,9 @@ h1,h2,h3,h4{margin:0;font-weight:inherit}
 
 /* 03 plan, drawn as a workshop sheet */
 .sheet{background-color:var(--card);background-image:linear-gradient(var(--faint) 1px,transparent 1px),linear-gradient(90deg,var(--faint) 1px,transparent 1px);background-size:24px 24px;border:1px solid var(--brass-d);box-shadow:0 0 0 7px var(--card),0 0 0 8px var(--oat);padding:clamp(20px,3.4vw,48px)}
-.plan-hint{margin:0 0 24px;font-size:14px;color:var(--umber)}
+.plan-hint{display:inline-flex;align-items:center;gap:10px;margin:0 0 24px;padding:8px 14px;border:1px dashed var(--brass-d);background:var(--ivory);font-size:14px;color:var(--ink)}
+.plan-hint .pin{flex:none;width:8px;height:8px;border-radius:50%;background:var(--brass-d)}
+.gr:hover .bar{background-color:var(--sand)}
 .g{display:flex;flex-direction:column}
 .gh,.gr{display:grid;grid-template-columns:minmax(0,clamp(220px,32%,360px)) minmax(0,1fr);column-gap:18px}
 .dimrow{position:relative;height:34px}
@@ -121,11 +123,11 @@ h1,h2,h3,h4{margin:0;font-weight:inherit}
 .lab .w{display:block;font-size:13px;color:var(--umber);margin-top:4px}
 .trk{position:relative;min-height:64px;border-inline:1px solid var(--brass-d);border-top:1px solid var(--rule);background-image:linear-gradient(to right,var(--rule) 1px,transparent 1px);background-size:calc(100% / var(--wk)) 100%}
 .g .gr:last-child .trk{border-bottom:1px solid var(--brass-d)}
-.bar{position:absolute;top:50%;transform:translateY(-50%);height:34px;border:1px solid var(--brass-d);background:var(--ivory);display:flex;align-items:center;padding:0 5px;transition:background .3s,border-color .3s}
+.bar{position:absolute;top:50%;transform:translateY(-50%);height:34px;border:1px solid var(--brass-d);background:var(--ivory);display:flex;align-items:center;padding:0 5px}
 .bar.later{background-image:repeating-linear-gradient(135deg,rgba(141,114,77,.22) 0 1px,transparent 1px 9px);border-right-style:dashed}
 .bar .k{flex:none;width:24px;height:24px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--card)}
 .gr:hover .bar{border-color:var(--ink)}
-.gr:hover .t{font-style:italic}
+
 .gr[aria-expanded=true]{color:var(--ink)}
 .gr[aria-expanded=true] .bar{background-color:var(--sand);border-color:var(--ink)}
 @media (max-width:760px){.gh,.gr{grid-template-columns:minmax(0,1fr)}.gh>.sp{display:none}.lab{grid-template-columns:48px minmax(0,1fr);padding-bottom:8px}.lab svg{width:48px}.trk{min-height:52px;border-top:0}.dim span{font-size:11px;padding:0 6px}}

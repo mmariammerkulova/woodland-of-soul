@@ -4,7 +4,7 @@ const COPY = {
     navHeard: "What I Heard", navVideo: "Video", navPlan: "The Plan", navSite: "The Website", navNext: "Next Step",
     eyebrow: "Proposal · December 2026",
     title: "Cradelle Studio Marketing Revamp Proposal",
-    lede: "A plan for the next three months: build a portfolio and a new website from the projects you already have, and use them to bring more of your work through interior designers.",
+    lede: "A plan for the next 90 days: build a portfolio and a new website from the projects you already have, and use them to bring more of your work through interior designers.",
     mClient: "Client", mClientV: "Cradelle Studio, Pêro Pinheiro",
     mBy: "Prepared by", mByV: "Maria Merkulova",
     mDate: "Date", mDateV: "16 December 2026",
@@ -36,7 +36,7 @@ const COPY = {
     vSoon: "Recording coming soon", vChapter: "Chapter",
 
     planTitle: "The Plan",
-    planIntro: "Five stages over about three months, in which the first month produces the portfolio and the new website, and the work with designers and the press starts only once the site is live, because both need something to point to.",
+    planIntro: "Five stages over 90 days, in which the first 30 days produce the portfolio and the new website, and the work with designers and the press starts only once the site is live, because both need something to point to.",
 
     siteTitle: "The Website",
     siteIntro: "I explored three directions and recommend the calmest one, because it keeps the typefaces, colours and wording of the current cradelle.studio, so the brand stays recognisable and only the layout of the pages changes. The portfolio uses larger, bolder photo layouts, and the one detail aimed at designers is a dimension line drawn across the images.",
@@ -60,7 +60,7 @@ const COPY = {
     navHeard: "Что я услышала", navVideo: "Видео", navPlan: "План", navSite: "Сайт", navNext: "Следующий шаг",
     eyebrow: "Предложение · декабрь 2026",
     title: "Cradelle Studio: предложение по обновлению маркетинга",
-    lede: "План на ближайшие три месяца: собрать портфолио и новый сайт из уже сделанных проектов и через них получать больше заказов от дизайнеров интерьера.",
+    lede: "План на ближайшие 90 дней: собрать портфолио и новый сайт из уже сделанных проектов и через них получать больше заказов от дизайнеров интерьера.",
     mClient: "Клиент", mClientV: "Cradelle Studio, Pêro Pinheiro",
     mBy: "Подготовила", mByV: "Мария Меркулова",
     mDate: "Дата", mDateV: "16 декабря 2026",
@@ -92,7 +92,7 @@ const COPY = {
     vSoon: "Запись скоро появится", vChapter: "Глава",
 
     planTitle: "План",
-    planIntro: "Пять этапов примерно на три месяца, из которых первый месяц уходит на портфолио и новый сайт, а работа с дизайнерами и прессой начинается только после запуска сайта, потому что и тем, и другим нужно что-то показать.",
+    planIntro: "Пять этапов на 90 дней, из которых первые 30 дней уходят на портфолио и новый сайт, а работа с дизайнерами и прессой начинается только после запуска сайта, потому что и тем, и другим нужно что-то показать.",
 
     siteTitle: "Сайт",
     siteIntro: "Я рассмотрела три направления и рекомендую самое спокойное, потому что оно сохраняет шрифты, цвета и формулировки нынешнего cradelle.studio, так что бренд остаётся узнаваемым, а меняется только то, как устроены страницы. В портфолио фотографии стоят крупнее и смелее, а единственная деталь для дизайнеров состоит в размерной линии, которая прорисовывается поверх изображений.",

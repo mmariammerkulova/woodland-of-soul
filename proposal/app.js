@@ -46,11 +46,11 @@ const VIDEOS = [
   function renderPlan() {
     const d = PLAN[L], u = d.ui, months = Math.ceil(W / 4);
     planRoot.innerHTML = `
-      <p class="plan-hint">${esc(d.hint)}</p>
+      <p class="plan-hint"><span class="pin" aria-hidden="true"></span>${esc(d.hint)}</p>
       <div class="g" id="gantt" role="group" aria-label="${esc(u.stagesAria)}" style="--wk:${W}">
         <div class="gh"><span class="sp"></span><div class="dimrow">${(PLAN.dimSpans || []).map((s, i) => `<div class="dim" style="${pos(s[0], s[1])}"><span>${esc(d.dims[i])}</span></div>`).join("")}</div></div>
         <div class="gh"><span class="sp"></span><div class="ruler">
-          <div class="months" style="grid-template-columns:repeat(${months},minmax(0,1fr))">${Array.from({ length: months }, (_, i) => `<span>${esc(u.month)} ${i + 1}</span>`).join("")}</div>
+          <div class="months" style="grid-template-columns:repeat(${months},minmax(0,1fr))">${Array.from({ length: months }, (_, i) => `<span>${esc(u.days)} ${i * 30 + 1}–${(i + 1) * 30}</span>`).join("")}</div>
           <div class="wks" style="grid-template-columns:repeat(${W},minmax(0,1fr))">${Array.from({ length: W }, (_, i) => `<span>${i + 1}</span>`).join("")}</div>
         </div></div>
         ${d.stages.map((s, i) => { const b = PLAN.bars[i] || [1, 1]; return `<button type="button" class="gr" data-i="${i}" aria-controls="detail" aria-expanded="false">
