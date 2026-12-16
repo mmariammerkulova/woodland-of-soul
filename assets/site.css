@@ -1,0 +1,66 @@
+/* Shared rules for the Cradelle review draft. Page-specific rules live in each page's <style>. */
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fbf7ef; -webkit-font-smoothing: antialiased; }
+img, video { max-width: 100%; }
+:focus-visible { outline: 2px solid #b49363; outline-offset: 3px; }
+
+.draft-banner {
+  font: 500 11px/1.4 Inter, system-ui, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #4b4037;
+  background: #efe3cf;
+  border-bottom: 1px solid #d9c3a2;
+  padding: 9px 16px;
+}
+
+/* Picture slots: labelled placeholders for photographs still to be taken */
+[data-picture-slot] {
+  background-image: repeating-linear-gradient(135deg, rgba(141, 114, 77, .12) 0 1px, transparent 1px 10px);
+  text-align: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+/* Navigation: a menu button replaces the link row on narrow screens */
+.nav-toggle {
+  display: none;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid;
+  border-radius: 9999px;
+  background: transparent;
+  font: 12px Inter, system-ui, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  .nav-toggle { display: inline-flex; align-items: center; }
+  .site-nav { display: none !important; }
+  .nav-cta { display: none !important; }
+  .site-header.open .site-nav {
+    display: flex !important;
+    flex-direction: column;
+    gap: 18px !important;
+    width: 100%;
+    padding: 12px 0 8px;
+    font-size: 14px !important;
+  }
+  .site-header.open .nav-cta { display: inline-flex !important; }
+  .site-header.overlay.open { background: rgba(33, 24, 18, .94) !important; }
+}
+
+/* Scroll-triggered animations: site.js pauses them until each element is in view */
+.js-anim-wait, .js-anim-wait img, .js-anim-wait video { animation-play-state: paused !important; }
+
+/* Draft-only: forms do not send */
+form button[type="button"] { cursor: default; }
+
+/* Phones: the 12-column desktop layouts stack into one column */
+@media (max-width: 760px) {
+  [style*="repeat(12,minmax(0,1fr))"] { grid-template-columns: minmax(0, 1fr) !important; }
+  [style*="repeat(12,minmax(0,1fr))"] > * { grid-column: 1 / -1 !important; margin-top: 0 !important; min-width: 0 !important; }
+  [style*="minmax(300px,1fr)"] > * { margin-top: 0 !important; }
+}

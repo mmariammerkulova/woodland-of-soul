@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Portfolio · Cradelle Studio</title>
+<link rel="icon" type="image/png" href="assets/img/mark-espresso.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+body{margin:0}
+a{color:#211812}a:hover{color:#7a6142}
+@keyframes curtain{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes settle{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadein{0%,60%{opacity:0}100%{opacity:1}}
+.ph{overflow:hidden;background:#efe3cf;animation:curtain 1.1s cubic-bezier(.16,1,.3,1) both}
+.ph img,.ph video{display:block;width:100%;height:100%;object-fit:cover;animation:settle 1.8s cubic-bezier(.16,1,.3,1) both;transition:transform .42s cubic-bezier(.22,1,.36,1)}
+.card{text-decoration:none;color:#211812;display:flex;flex-direction:column;gap:14px}
+.card:hover .ph img{transform:scale(1.03)}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+.dim{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s cubic-bezier(.16,1,.3,1) .6s forwards}
+.dimt{animation:fadein 2.2s ease both}
+.strip{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.strip>a{flex:0 0 clamp(260px,30vw,440px);scroll-snap-align:start}
+@media (prefers-reduced-motion:reduce){.ph,.ph img,.ph video,.rise,.dim,.dimt{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="draft-banner" role="note">Draft for review · photographs are placeholder renders, and text in [brackets] is still to be confirmed</div>
+<div style="background:#fbf7ef;color:#211812;font-family:Inter,system-ui,sans-serif;min-height:100vh;overflow-x:clip">
+<header class="site-header" style="font-family:Inter,system-ui,sans-serif;color:#211812;background:#fbf7ef;border-bottom:1px solid #d9c3a2">
+<div style="max-width:1440px;margin:0 auto;box-sizing:border-box;padding:24px clamp(20px,4vw,64px);display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between">
+<a href="index.html" aria-label="Cradelle home" style="display:flex;align-items:center;gap:14px;font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;font-weight:400;letter-spacing:.18em;line-height:1;text-decoration:none;color:#211812"><img src="assets/img/mark-espresso.png" alt="" style="display:block;width:36px;height:44px;object-fit:contain"><span>Cradelle</span></a>
+<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" style="color:#211812;border-color:#211812">Menu</button>
+<nav id="site-nav" class="site-nav" aria-label="Main" style="display:flex;flex-wrap:wrap;gap:8px 24px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;--menu-bg:#fbf7ef">
+<a href="whole-home.html" style="text-decoration:none;padding-bottom:3px;color:#211812;border-bottom:1px solid transparent">Whole Home</a>
+<a href="kitchens.html" style="text-decoration:none;padding-bottom:3px;color:#211812;border-bottom:1px solid transparent">Kitchens</a>
+<a href="portfolio.html" style="text-decoration:none;padding-bottom:3px;color:#211812;border-bottom:1px solid #b49363" aria-current="page">Portfolio</a>
+<a href="collaboration.html" style="text-decoration:none;padding-bottom:3px;color:#211812;border-bottom:1px solid transparent">Collaboration</a>
+<a href="workshop.html" style="text-decoration:none;padding-bottom:3px;color:#211812;border-bottom:1px solid transparent">Workshop</a>
+<a href="stories.html" style="text-decoration:none;padding-bottom:3px;color:#211812;border-bottom:1px solid transparent">Stories</a>
+<a href="journal.html" style="text-decoration:none;padding-bottom:3px;color:#211812;border-bottom:1px solid transparent">Journal</a>
+<a href="about.html" style="text-decoration:none;padding-bottom:3px;color:#211812;border-bottom:1px solid transparent">About</a>
+</nav>
+<a class="nav-cta" href="contact.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:9999px;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:#211812;color:#fbf7ef">Start your project</a>
+</div>
+</header>
+<main style="max-width:1440px;margin:0 auto;box-sizing:border-box;padding:0 clamp(20px,4vw,64px) clamp(72px,8vw,120px);display:flex;flex-direction:column;gap:clamp(72px,8vw,128px)">
+
+<section style="padding-top:clamp(48px,7vw,96px);display:flex;flex-direction:column;gap:26px;max-width:960px">
+<div class="rise" style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7a6142">Portfolio</div>
+<h1 class="rise" style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(52px,7.4vw,112px);line-height:.94;letter-spacing:-.015em;animation-delay:.08s">Rooms built <span style="font-style:italic">around</span> architecture.</h1>
+<p class="rise" style="margin:0;font-size:17px;line-height:1.65;max-width:600px;color:#4b4037;animation-delay:.16s">Each project was drawn, engineered, made and installed by one team. Browse by the way a room is lived in.</p>
+<nav aria-label="Rooms" class="rise" style="display:flex;flex-wrap:wrap;gap:6px 30px;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;animation-delay:.24s">
+<a href="#live" style="text-decoration:none">Live.</a><a href="#cook" style="text-decoration:none">Cook.</a><a href="#store" style="text-decoration:none">Store.</a><a href="#work" style="text-decoration:none">Work.</a><a href="#rest" style="text-decoration:none">Rest.</a>
+</nav>
+</section>
+
+<a href="story-library-wall.html" class="card">
+<div class="ph" style="aspect-ratio:16/8;animation-delay:.2s"><video src="assets/video/hall-wall.mp4" poster="assets/img/hall-wall.jpg" autoplay muted loop playsinline aria-label="Slow push towards a greige hall wall with lit walnut niches"></video></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px 48px;justify-content:space-between;align-items:flex-end">
+<div style="display:flex;flex-direction:column;gap:10px;max-width:660px"><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Whole Home · Entrance wall</div><h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(32px,3.6vw,48px);line-height:1.05">A hall wall that keeps a whole household out of sight</h2></div>
+<div style="font-size:14px;color:#4b4037;font-style:italic;line-height:1.5">Greige lacquer, walnut niches, stone bench<br>Designed with [Studio] · [Year]</div>
+</div>
+</a>
+
+<section id="live" style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;align-items:baseline;gap:20px"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7a6142">01</span><h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-style:italic;font-size:clamp(64px,9vw,140px);line-height:.85">Live.</h2></div>
+<div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start">
+<a href="portfolio.html" class="card" style="grid-column:span 4;min-width:220px;margin-top:clamp(0px,8vw,140px)"><div class="ph" style="aspect-ratio:2/3"><img src="assets/img/site-live.jpg" alt="Living room wall with lit walnut shelving"></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Media wall · walnut, plaster</div></a>
+<a href="story-library-wall.html" class="card" style="grid-column:span 8;min-width:280px"><div class="ph" style="aspect-ratio:16/10;animation-delay:.1s"><video src="assets/video/library-wall.mp4" poster="assets/img/walnut-library.jpg" autoplay muted loop playsinline aria-label="Camera drifts along a lit library wall"></video></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Library wall · smoked oak, stone</div><h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:32px;line-height:1.1">A reading room built into the wall</h3></a>
+</div>
+</section>
+
+<section id="cook" style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;align-items:baseline;gap:20px;justify-content:flex-end"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7a6142">02</span><h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(64px,9vw,140px);line-height:.85">Cook.</h2></div>
+<div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end">
+<a href="portfolio.html" class="card" style="grid-column:span 8;min-width:280px"><div class="ph" style="aspect-ratio:16/10"><img src="assets/img/walnut-kitchen.jpg" alt="Walnut kitchen with a dark stone waterfall island"></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Walnut kitchen · walnut veneer, dark stone</div><h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:32px;line-height:1.1">Walnut, stone and one warm line of light</h3></a>
+<a href="portfolio.html" class="card" style="grid-column:span 4;min-width:220px"><div class="ph" style="aspect-ratio:2/3;animation-delay:.1s"><img src="assets/img/site-cook.jpg" alt="Kitchen with a limestone island and walnut tall units"></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Island kitchen · walnut, limestone</div></a>
+</div>
+</section>
+
+<section id="store" style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px"><div style="display:flex;align-items:baseline;gap:20px"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7a6142">03</span><h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(64px,9vw,140px);line-height:.85">Store.</h2></div><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Drag to browse</span></div>
+<div class="strip">
+<a href="portfolio.html" class="card"><div class="ph" style="aspect-ratio:3/4"><img src="assets/img/oak-dressing.jpg" alt="Light oak dressing room with an island"></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Dressing room · oak, linen lacquer</div></a>
+<a href="portfolio.html" class="card"><div class="ph" style="aspect-ratio:3/4;animation-delay:.08s"><img src="assets/img/site-store.jpg" alt="Corridor of walnut wardrobes with brass pulls"></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Wardrobe corridor · walnut, brass</div></a>
+<a href="portfolio.html" class="card"><div class="ph" style="aspect-ratio:3/4;animation-delay:.16s"><img src="assets/img/hall-wall.jpg" alt="Hall wall with lit walnut niches and a stone bench" style="object-position:48% 50%"></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Entrance wall · lacquer, walnut, stone</div></a>
+</div>
+</section>
+
+<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(24px,3vw,48px)">
+<a id="work" href="portfolio.html" class="card"><div style="display:flex;align-items:baseline;gap:18px"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7a6142">04</span><span style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:80px;line-height:.9">Work.</span></div><div class="ph" style="aspect-ratio:4/5"><img src="assets/img/site-work.jpg" alt="Study with a lit walnut shelving wall"></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Study wall · walnut, stone</div></a>
+<a id="rest" href="portfolio.html" class="card" style="margin-top:clamp(0px,6vw,96px)"><div style="display:flex;align-items:baseline;gap:18px"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7a6142">05</span><span style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-style:italic;font-size:80px;line-height:.9">Rest.</span></div><div class="ph" style="aspect-ratio:4/5;animation-delay:.1s"><img src="assets/img/site-rest.jpg" alt="Bedroom wall with upholstered headboard and lit shelf"></div><div style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4b4037">Bed wall · walnut, upholstery</div></a>
+</section>
+
+<section style="background:#efe3cf;padding:clamp(32px,5vw,64px);display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;align-items:center">
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(30px,3.4vw,48px);line-height:1.08;max-width:760px">Designing a project of your own? See how we work with studios on the <span style="font-style:italic">Collaboration</span> page.</p>
+<a href="collaboration.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:9999px;border:1px solid #211812;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase">For designers</a>
+</section>
+
+</main>
+
+<footer style="background:#211812;color:#fbf7ef;font-family:Inter,system-ui,sans-serif">
+<div style="max-width:1440px;margin:0 auto;box-sizing:border-box;padding:72px clamp(20px,4vw,64px) 32px;display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-wrap:wrap;gap:32px 64px;justify-content:space-between;align-items:flex-end">
+<div style="display:flex;flex-direction:column;gap:28px"><a href="index.html" aria-label="Cradelle home" style="display:flex;align-items:center;gap:14px;font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;letter-spacing:.18em;line-height:1;color:#fbf7ef;text-decoration:none"><img src="assets/img/mark-ivory.png" alt="" style="display:block;width:36px;height:44px;object-fit:contain"><span>Cradelle</span></a>
+<p style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(36px,4.4vw,60px);line-height:1.02;max-width:680px">A quieter way to build <span style="font-style:italic">ambitious</span> interiors.</p></div>
+<a href="contact.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:9999px;background:#fbf7ef;color:#211812;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase">Start your project</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;border-top:1px solid #4b4037;padding-top:32px;font-size:14px;line-height:1.9">
+<div style="display:flex;flex-direction:column"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#b49363;margin-bottom:8px">Work</span><a href="whole-home.html" style="color:#fbf7ef;text-decoration:none">Whole Home</a><a href="kitchens.html" style="color:#fbf7ef;text-decoration:none">Kitchens</a><a href="portfolio.html" style="color:#fbf7ef;text-decoration:none">Portfolio</a><a href="stories.html" style="color:#fbf7ef;text-decoration:none">Client Stories</a></div>
+<div style="display:flex;flex-direction:column"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#b49363;margin-bottom:8px">Studio</span><a href="collaboration.html" style="color:#fbf7ef;text-decoration:none">Collaboration</a><a href="workshop.html" style="color:#fbf7ef;text-decoration:none">The Workshop</a><a href="journal.html" style="color:#fbf7ef;text-decoration:none">Journal</a><a href="about.html" style="color:#fbf7ef;text-decoration:none">About</a></div>
+<div style="display:flex;flex-direction:column"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#b49363;margin-bottom:8px">Contact</span><a href="mailto:geral@cradelle.studio" style="color:#fbf7ef;text-decoration:none">geral@cradelle.studio</a><a href="https://wa.me/351913001307" style="color:#fbf7ef;text-decoration:none">WhatsApp +351 913 001 307</a><span style="color:#d9c3a2">Workshop in Pêro Pinheiro, Sintra</span></div>
+<div style="display:flex;flex-direction:column"><span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#b49363;margin-bottom:8px">Follow</span><a href="https://www.instagram.com/cradellestudio/" style="color:#fbf7ef;text-decoration:none">Instagram</a><a href="https://t.me/cradellestudio" style="color:#fbf7ef;text-decoration:none">Telegram</a></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#d9c3a2"><span>© 2026 Cradelle Studio</span><span>Privacy · Cookies · Terms</span><span>Designed &amp; built in Portugal</span></div>
+</div>
+</footer>
+</div>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
