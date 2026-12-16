@@ -52,18 +52,18 @@ const PLAN = {
     "k": "A",
     "t": "Audit existing content and create a pipeline",
     "w": "Week 1",
-    "goal": "We need to see what is already on the line to see when and which content is coming.",
+    "goal": "We need to see which projects are already in production, so that we know what content is coming and when.",
     "work": [
      "List the projects in progress and when each will be ready for photography and video.",
      "Sort the existing photos and videos by type, such as whole homes, kitchens, single pieces, the workshop and the team, and mark the gaps.",
      "Note which clients are willing to give a testimonial or let a camera into their home, since they are willing but nobody has asked them yet.",
-     "Briefing for the photographer and the video team on style and lights."
+     "Brief the photographer and the video team on style and lighting."
     ],
     "get": [
      "An inventory of existing photo and video, with the gaps marked.",
      "A shoot calendar tied to the dates projects finish.",
      "Briefs for the creatives.",
-     "Base for Portfolio section on the website"
+     "The material for the portfolio section of the website."
     ],
     "need": [
      "Access to the photo and video archive.",
@@ -75,24 +75,24 @@ const PLAN = {
    {
     "k": "B",
     "t": "Listen to designers",
-    "w": "Week 1-2, alongside the audit",
+    "w": "Weeks 1-2, alongside the audit",
     "goal": "Because you want to work through designers, the website has to answer their questions, so we ask them directly what they need from a producer.",
     "work": [
-     "Talk to 5 designers you already work with, whoever agrees. I can try interviewing more",
+     "Talk to the designers you already work with, up to five of those who agree, and I can interview more if that helps.",
      "Ask what they do with finished projects, how they build their own portfolios and what they choose to show.",
      "Ask what they want from a production company before they bring it into a project.",
      "Ask about publishing in interior magazines: who does it, who doesn't, and why.",
-     "Research the designers you want to work with, get at least 2 to talk."
+     "Research the designers you want to work with, and get at least two of them to talk to us."
     ],
     "get": [
      "A short summary of what the designers said.",
-     "Brief for the portfolio section of the website",
-     "Brief for the Collaboration section of the website"
+     "Brief for the portfolio section of the website.",
+     "Brief for the Collaboration section of the website."
     ],
     "need": [
      "Introductions to the designers you work with, and the list of who you want to work with."
     ],
-    "when": "Week 1-2, alongside the audit"
+    "when": "Weeks 1-2, alongside the audit."
    },
    {
     "k": "C",
@@ -123,7 +123,7 @@ const PLAN = {
     "w": "After the new site is live",
     "goal": "We want you to be the workshop designers think of first, and that comes from relationships.",
     "work": [
-     "Invite a small group of designers to the workshop for 『an evening of making a shelf together』, with drinks and conversation about the industry and no sales pitch.",
+     "Invite a small group of designers to the workshop for “an evening of making a shelf together”, with drinks and conversation about the industry and no sales pitch.",
      "Weigh the distance honestly, and if the workshop is too far for an evening, find a format closer to Lisbon.",
      "Follow up on what the designers asked for in stage B."
     ],
@@ -177,7 +177,7 @@ const PLAN = {
     0
    ],
    [
-    "Collaborations",
+    "Collaboration",
     "working name",
     0
    ],
@@ -267,7 +267,7 @@ const PLAN = {
  },
  "ru": {
   "h1": "Маркетинговый план для Cradelle Studio",
-  "intro": "Что я услышала: 1. Вы хотите, чтобы больше заказов приходило к вам через дизайнеров интерьера, а в итоге — чтобы вашими клиентами стали сами дизайнеры. 2. Вы хотите масштабировать и стандартизировать производство кухонь. 3. Вы хотите добавить в предложение мягкую мебель вместе с партнёром из Порту.",
+  "intro": "Что я услышала: 1. Вы хотите, чтобы больше заказов приходило к вам через дизайнеров интерьера, а в итоге чтобы вашими клиентами стали сами дизайнеры. 2. Вы хотите масштабировать и стандартизировать производство кухонь. 3. Вы хотите добавить в предложение мягкую мебель вместе с партнёром из Порту.",
   "hint": "Кликните на этап, чтобы открыть. Сроки предварительные и могут сдвигаться.",
   "dims": [
    "≈ 1 месяц",
@@ -287,7 +287,7 @@ const PLAN = {
     "goal": "Нужно увидеть, какие проекты уже в работе, чтобы понимать, когда и какой контент появится.",
     "work": [
      "Составить список проектов в работе и указать, когда каждый будет готов к фото- и видеосъёмке.",
-     "Разобрать имеющиеся фото и видео по типам — целые дома, кухни, отдельные предметы, мастерская и команда — и отметить пробелы.",
+     "Разобрать имеющиеся фото и видео по типам (целые дома, кухни, отдельные предметы, мастерская и команда) и отметить пробелы.",
      "Отметить клиентов, готовых дать отзыв или пустить камеру к себе домой",
      "Брифинг для фотографа и видеокоманды по стилю и свету."
     ],
@@ -310,7 +310,7 @@ const PLAN = {
     "w": "Недели 1–2, параллельно с аудитом",
     "goal": "Раз вы хотите работать через дизайнеров, сайт должен отвечать на их вопросы, поэтому мы напрямую спрашиваем их, что им нужно от производителя.",
     "work": [
-     "Поговорить с пятью дизайнерами, с которыми вы уже работаете, — со всеми, кто согласится. Могу попробовать опросить и больше.",
+     "Поговорить с дизайнерами, с которыми вы уже работаете, с пятью из тех, кто согласится; могу опросить и больше, если это поможет.",
      "Узнать, что они сами делают со своими готовыми проектами, как собирают своё портфолио и что выбирают для показа.",
      "Узнать, чего они ждут от производственной компании, прежде чем привлечь её к проекту.",
      "Спросить о публикациях в интерьерных журналах: кто это делает, кто нет и почему.",
@@ -331,7 +331,7 @@ const PLAN = {
     "t": "Сначала портфолио, затем сайт",
     "w": "Первый месяц, по итогам этапов A и B",
     "map": true,
-    "goal": "Дизайнерам нужно видеть, что вы уже сделали и что можете сделать — от одного шкафа до целого дома, поэтому сначала создаётся портфолио, а сайт перестраивается вокруг него.",
+    "goal": "Дизайнерам нужно видеть, что вы уже сделали и что можете сделать, от одного шкафа до целого дома, поэтому сначала создаётся портфолио, а сайт перестраивается вокруг него.",
     "work": [
      "Первым собрать раздел портфолио.",
      "Поддерживать работу текущего сайта небольшими обновлениями, пока создаётся новый.",
@@ -355,7 +355,7 @@ const PLAN = {
     "w": "После запуска нового сайта",
     "goal": "Мы хотим, чтобы дизайнеры первым делом вспоминали о вашей мастерской, а это строится на отношениях.",
     "work": [
-     "Пригласить небольшую группу дизайнеров в мастерскую на «вечер, когда мы вместе делаем полку (пока не ясно что на самом деле)» — с напитками, разговорами об индустрии и без продаж.",
+     "Пригласить небольшую группу дизайнеров в мастерскую на «вечер, когда мы вместе делаем полку (пока не ясно что на самом деле)», с напитками, разговорами об индустрии и без продаж.",
      "Вернуться к пожеланиям, которые дизайнеры высказали на этапе B."
     ],
     "get": [
