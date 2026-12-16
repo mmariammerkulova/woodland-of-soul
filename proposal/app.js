@@ -2,7 +2,7 @@
 // Video chapters. To add a recording, either upload an .mp4 to proposal/video/ under the file name below,
 // or paste a Loom, YouTube or Vimeo share link into "embed" (an embed link wins over the file).
 const VIDEOS = [
-  { key: "v1", file: "video/01-what-i-heard.mp4", embed: "" },
+  { key: "v1", file: "video/01-what-i-heard.mp4", poster: "video/01-what-i-heard.jpg", embed: "" },
   { key: "v2", file: "video/02-the-plan.mp4", embed: "" },
   { key: "v3", file: "video/03-website-direction.mp4", embed: "" },
   { key: "v4", file: "video/04-website-tour.mp4", embed: "" },
@@ -132,6 +132,7 @@ const VIDEOS = [
       stage.innerHTML = placeholder(vcur);
       const vid = document.createElement("video");
       vid.controls = true; vid.preload = "metadata"; vid.playsInline = true;
+      if (v.poster) vid.poster = v.poster;
       vid.addEventListener("loadedmetadata", () => { stage.innerHTML = ""; stage.appendChild(vid); }, { once: true });
       vid.src = v.file;
     } else {
