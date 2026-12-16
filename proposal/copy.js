@@ -1,9 +1,9 @@
 // Page copy in English and Russian. Every element with data-t="key" takes COPY[lang][key].
 const COPY = {
   en: {
-    navHeard: "What I heard", navVideo: "Video", navPlan: "The plan", navSite: "The website", navNext: "Next step",
+    navHeard: "What I Heard", navVideo: "Video", navPlan: "The Plan", navSite: "The Website", navNext: "Next Step",
     eyebrow: "Proposal · December 2026",
-    title: "Cradelle Studio Marketing Revamp proposal",
+    title: "Cradelle Studio Marketing Revamp Proposal",
     lede: "A month of focused work to turn the studio's craft into a portfolio, a website and relationships that bring interior designers to the workshop.",
     mClient: "Client", mClientV: "Cradelle Studio, Pêro Pinheiro",
     mBy: "Prepared by", mByV: "Maria Merkulova",
@@ -11,7 +11,7 @@ const COPY = {
     mScope: "Scope", mScopeV: "Content audit, designer research, portfolio and website, designer relationships, press",
     contents: "Contents",
 
-    heardTitle: "What I heard",
+    heardTitle: "What I Heard",
     heardIntro: "Notes from our conversation, gathered into where the studio is today, where it wants to go and what stands in between.",
     heardA: "Where the studio is",
     heardA1: "Upper-middle and high-end interiors, with everything made in-house from scratch: cutting, bending, finishing and painting on your own equipment.",
@@ -30,15 +30,15 @@ const COPY = {
     heardSoLead: "What this means.",
     heardSo: "Build the portfolio first, speak to designers quietly but precisely, and use what the studio already has: the content, the goodwill of its clients and the workshop itself.",
 
-    videoTitle: "Video overview",
+    videoTitle: "Video Overview",
     videoIntro: "A walk through the proposal in my own words, in short chapters that can be watched in any order.",
-    v1: "What I heard", v2: "The plan, stage by stage", v3: "The website direction", v4: "A tour of the draft website", v5: "Next steps",
+    v1: "Video Presentation of the Plan", v2: "Website Overview", v3: "Next Steps",
     vSoon: "Recording coming soon", vChapter: "Chapter",
 
-    planTitle: "The plan",
+    planTitle: "The Plan",
     planIntro: "Five stages over about three months. The first month lays the foundations, and the relationships with designers and the press follow once the new site is live.",
 
-    siteTitle: "The website",
+    siteTitle: "The Website",
     siteIntro: "Of the three directions I explored, I recommend the quietest. It grows out of the typefaces, colours and claims already on cradelle.studio, borrows bolder photo layouts for the portfolio, and nods to designers with a single detail: a line of measurement drawn across the image.",
     siteDir: "Direction", siteDirName: "Quiet Room", siteDirWords: "quiet, measured, editorial",
     sitePalette: "Palette, from the current site", siteType: "Typefaces, from the current site",
@@ -51,7 +51,7 @@ const COPY = {
     siteOpen: "Open the website draft",
     siteOpenNote: "A clickable draft for critique: the photographs are placeholder renders, and text in [brackets] is still to be confirmed.",
 
-    nextTitle: "Next step",
+    nextTitle: "Next Step",
     backTop: "Back to the top",
     foot: "Prepared for Cradelle Studio by Maria Merkulova, December 2026",
     draftNote: "Draft for discussion"
@@ -88,7 +88,7 @@ const COPY = {
 
     videoTitle: "Видеообзор",
     videoIntro: "Я рассказываю о предложении своими словами, короткими главами, которые можно смотреть в любом порядке.",
-    v1: "Что я услышала", v2: "План по этапам", v3: "Визуальное направление сайта", v4: "Обзор черновика сайта", v5: "Следующие шаги",
+    v1: "Видеопрезентация плана", v2: "Обзор сайта", v3: "Следующие шаги",
     vSoon: "Запись скоро появится", vChapter: "Глава",
 
     planTitle: "План",
