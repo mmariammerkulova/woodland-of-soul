@@ -226,7 +226,30 @@ h1,h2,h3,h4{margin:0;font-weight:inherit}
 .after{margin-top:clamp(24px,3vw,36px);padding:clamp(18px,2.4vw,28px);border:1px dashed var(--brass-d)}
 .after .lbl{margin-bottom:12px}
 .after .pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));column-gap:32px;border-top:0}
-@media (max-width:860px){.pcards{grid-template-columns:1fr}.tl{display:none}}
+.why{margin-top:clamp(20px,2.4vw,32px);border:1px solid var(--brass-d);background:var(--ivory)}
+.why summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;padding:0 clamp(18px,2.4vw,28px);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.why summary::-webkit-details-marker{display:none}
+.why summary .pm{flex:none;width:26px;height:26px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:15px;letter-spacing:0;transition:transform .3s var(--ease)}
+.why[open] summary .pm{transform:rotate(45deg)}
+.why summary:hover .pm{background:var(--ink);color:var(--ivory)}
+.why .body{padding:0 clamp(18px,2.4vw,28px) clamp(18px,2.4vw,28px);display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(24px,4vw,64px)}
+.rates{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;border-top:1px solid var(--ink);font-size:14.5px}
+.rates dt,.rates dd{margin:0;padding:10px 0;border-bottom:1px solid var(--rule)}
+.rates dt{color:var(--umber);padding-right:16px}
+.rates dd{text-align:right;font-variant-numeric:tabular-nums}
+.rates .me dt,.rates .me dd{color:var(--ink);font-weight:500}
+.why h4{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-t);margin:0 0 10px}
+.why .src{font-size:12px;color:var(--umber);margin:12px 0 0}
+.why .argue{font-family:var(--serif);font-weight:300;font-size:clamp(22px,2vw,28px);line-height:1.25;margin:0}
+.why .argue strong{font-weight:500;font-style:italic}
+.suggest{margin-top:clamp(20px,2.4vw,32px);background:var(--sand);padding:clamp(18px,2.4vw,28px)}
+.suggest .lbl{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.suggest .lbl::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brass-d)}
+.suggest .pl{border-top-color:var(--brass-d)}
+.suggest .pl li{border-bottom-color:rgba(141,114,77,.25)}
+.suggest p{margin:14px 0 0;font-size:14.5px;color:var(--umber)}
+@media (max-width:860px){.pcards{grid-template-columns:1fr}.tl{display:none}.why .body{grid-template-columns:1fr}}
+@media (max-width:560px){.rates{grid-template-columns:1fr}.rates dt{border-bottom:0;padding-bottom:0}.rates dd{text-align:left;padding-top:2px}.why .argue{font-size:20px}}
 
 footer{background:var(--ink);color:var(--ivory)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;padding-top:40px;padding-bottom:40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oat)}
@@ -366,6 +389,15 @@ footer a{color:var(--ivory)}
 </div>
 </article>
 </div>
+<details class="why">
+<summary><span class="pm" aria-hidden="true">+</span><span data-t="whyBtn"></span></summary>
+<div class="body">
+<div><h4 data-t="whyWebH"></h4><dl class="rates"><dt data-t="wW1"></dt><dd data-t="wW1v"></dd><dt data-t="wW2"></dt><dd data-t="wW2v"></dd><dt data-t="wW3"></dt><dd data-t="wW3v"></dd><div class="me" style="display:contents"><dt data-t="wWme"></dt><dd data-t="wWmev"></dd></div></dl></div>
+<div><h4 data-t="whyMonH"></h4><dl class="rates"><dt data-t="wM1"></dt><dd data-t="wM1v"></dd><dt data-t="wM2"></dt><dd data-t="wM2v"></dd><dt data-t="wM3"></dt><dd data-t="wM3v"></dd><dt data-t="wM4"></dt><dd data-t="wM4v"></dd><div class="me" style="display:contents"><dt data-t="wMme"></dt><dd data-t="wMmev"></dd></div></dl></div>
+<div style="grid-column:1/-1"><p class="argue"><strong data-t="whyLead"></strong> <span data-t="whyText"></span></p><p class="src" data-t="whySrc"></p></div>
+</div>
+</details>
+<div class="suggest"><div class="lbl" data-t="sugLbl"></div><ul class="pl"><li data-t="sug1"></li><li data-t="sug2"></li></ul><p data-t="sugNote"></p></div>
 <div class="after"><div class="lbl" data-t="prAfter"></div><ul class="pl"><li data-t="prA1"></li><li data-t="prA2"></li><li data-t="prA3"></li><li data-t="prA4"></li></ul></div>
 </div>
 </div>
@@ -375,8 +407,8 @@ footer a{color:var(--ivory)}
 
 <footer><div class="wrap"><span data-t="foot"></span><a href="#top" data-t="backTop">Back to the top</a></div></footer>
 
-<script src="plan-data.js?v=202612181410"></script>
-<script src="copy.js?v=202612181410"></script>
-<script src="app.js?v=202612181410"></script>
+<script src="plan-data.js?v=202612181420"></script>
+<script src="copy.js?v=202612181420"></script>
+<script src="app.js?v=202612181420"></script>
 </body>
 </html>
