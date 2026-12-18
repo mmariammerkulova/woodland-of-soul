@@ -52,6 +52,9 @@ const COPY = {
     siteOpenNote: "The draft is clickable so that you can comment on it; the photographs are placeholder renders, and text in [brackets] still needs your facts.",
 
     nextTitle: "Next Step",
+    navPrice: "Scope and Pricing", priceTitle: "Scope and Pricing",
+    priceIntro: "How the work is split and what each part costs. You can zoom and drag inside the board to read every box, or open it full size in Figma.",
+    priceOpen: "Open the board in Figma",
     backTop: "Back to the top",
     foot: "Prepared for Cradelle Studio by Maria Merkulova, December 2026",
     draftNote: "Draft for discussion"
@@ -108,6 +111,9 @@ const COPY = {
     siteOpenNote: "Черновик кликабельный, чтобы его было удобно комментировать; фотографии в нём временные рендеры, текст в [скобках] ждёт ваших данных, а сам сайт пока на английском.",
 
     nextTitle: "Следующий шаг",
+    navPrice: "Объём и стоимость", priceTitle: "Объём и стоимость",
+    priceIntro: "Как разделена работа и сколько стоит каждая часть. Доску можно приближать и перетаскивать, чтобы прочитать каждый блок, или открыть её целиком в Figma (доска на английском).",
+    priceOpen: "Открыть доску в Figma",
     backTop: "Наверх",
     foot: "Подготовлено для Cradelle Studio Марией Меркуловой, декабрь 2026",
     draftNote: "Черновик для обсуждения"
