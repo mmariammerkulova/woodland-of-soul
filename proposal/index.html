@@ -206,10 +206,28 @@ h1,h2,h3,h4{margin:0;font-weight:inherit}
 .tb dt:last-of-type,.tb dd:last-of-type{border-bottom:0}
 @media (max-width:860px){.next p,.tb{grid-column:1/-1}}
 /* 06 scope and pricing */
-.board{position:relative;aspect-ratio:16/10;min-height:420px;border:1px solid var(--brass-d);box-shadow:0 0 0 7px var(--card),0 0 0 8px var(--oat);background:var(--card)}
-.board iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.board-open{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:4px}
-@media (max-width:760px){.board{aspect-ratio:3/4}}
+.tl{display:grid;grid-template-columns:1fr 2fr;margin-bottom:24px}
+.tl span{position:relative;height:34px;border-inline:1px solid var(--brass-d);display:grid;place-items:center;margin-left:-1px}
+.tl span::before{content:"";position:absolute;inset-inline:0;top:50%;border-top:1px solid var(--brass-d)}
+.tl b{position:relative;z-index:1;background:var(--card);padding:0 10px;font-weight:400;font-size:12px;color:var(--brass-t);white-space:nowrap}
+.pcards{display:grid;grid-template-columns:1fr 2fr;gap:clamp(20px,2.4vw,36px);align-items:stretch}
+.pc{border:1px solid var(--brass-d);background:var(--ivory);padding:clamp(20px,2.6vw,36px);display:flex;flex-direction:column;gap:20px}
+.pc h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px);line-height:1.05;margin-top:6px}
+.amt{font-family:var(--serif);font-weight:300;font-size:clamp(48px,5vw,76px);line-height:.95}
+.pc .note{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-t);margin-top:8px}
+.pc .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 36px}
+.opts{border-top:1px solid var(--ink)}
+.opts div{display:flex;flex-direction:column;gap:2px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.opts span{font-size:14px;color:var(--umber)}
+.opts strong{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.4vw,34px);line-height:1.1}
+.pl{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.pl li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.5}
+.pl li::before{content:"";position:absolute;left:0;top:1.3em;width:12px;border-top:1px solid var(--brass)}
+.after{margin-top:clamp(24px,3vw,36px);padding:clamp(18px,2.4vw,28px);border:1px dashed var(--brass-d)}
+.after .lbl{margin-bottom:12px}
+.after .pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));column-gap:32px;border-top:0}
+@media (max-width:860px){.pcards{grid-template-columns:1fr}.tl{display:none}}
+
 footer{background:var(--ink);color:var(--ivory)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;padding-top:40px;padding-bottom:40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oat)}
 footer a{color:var(--ivory)}
@@ -332,10 +350,24 @@ footer a{color:var(--ivory)}
 <section class="sec" id="pricing">
 <div class="wrap">
 <div class="sec-head"><span class="num">06</span><h2 data-t="priceTitle">Scope and Pricing</h2><p data-t="priceIntro"></p></div>
-<div class="board reveal up">
-<iframe title="Cradelle engagement pricing board" src="https://embed.figma.com/board/ESYHUoKdGUWxOxJf8DVuJF/Cradelle-engagement-pricing?node-id=0-1&amp;embed-host=share" allowfullscreen loading="lazy"></iframe>
+<div class="sheet reveal up">
+<div class="tl" aria-hidden="true"><span><b data-t="pr1Lbl"></b></span><span><b data-t="pr2Lbl"></b></span></div>
+<div class="pcards">
+<article class="pc">
+<div><div class="lbl" data-t="pr1Lbl"></div><h3 data-t="pr1Title"></h3></div>
+<div><div class="amt" data-t="pr1Price"></div><div class="note" data-t="pr1Note"></div></div>
+<ul class="pl"><li data-t="pr1i1"></li><li data-t="pr1i2"></li><li data-t="pr1i3"></li><li data-t="pr1i4"></li><li data-t="pr1i5"></li><li data-t="pr1i6"></li></ul>
+</article>
+<article class="pc">
+<div><div class="lbl" data-t="pr2Lbl"></div><h3 data-t="pr2Title"></h3></div>
+<div class="in">
+<div><div class="opts"><div><span data-t="pr2o1"></span><strong data-t="pr2o1v"></strong></div><div><span data-t="pr2o2"></span><strong data-t="pr2o2v"></strong></div></div><div class="note" data-t="pr2Note"></div></div>
+<ul class="pl"><li data-t="pr2i1"></li><li data-t="pr2i2"></li><li data-t="pr2i3"></li><li data-t="pr2i4"></li><li data-t="pr2i5"></li><li data-t="pr2i6"></li><li data-t="pr2i7"></li></ul>
 </div>
-<a class="board-open" href="https://www.figma.com/board/ESYHUoKdGUWxOxJf8DVuJF/Cradelle-engagement-pricing" target="_blank" rel="noopener"><span data-t="priceOpen">Open the board in Figma</span> <span aria-hidden="true">↗</span></a>
+</article>
+</div>
+<div class="after"><div class="lbl" data-t="prAfter"></div><ul class="pl"><li data-t="prA1"></li><li data-t="prA2"></li><li data-t="prA3"></li><li data-t="prA4"></li></ul></div>
+</div>
 </div>
 </section>
 
@@ -343,8 +375,8 @@ footer a{color:var(--ivory)}
 
 <footer><div class="wrap"><span data-t="foot"></span><a href="#top" data-t="backTop">Back to the top</a></div></footer>
 
-<script src="plan-data.js?v=202612181400"></script>
-<script src="copy.js?v=202612181400"></script>
-<script src="app.js?v=202612181400"></script>
+<script src="plan-data.js?v=202612181410"></script>
+<script src="copy.js?v=202612181410"></script>
+<script src="app.js?v=202612181410"></script>
 </body>
 </html>
